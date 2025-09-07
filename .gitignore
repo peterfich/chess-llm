@@ -1,0 +1,4 @@
+models/
+article.txt
+*.pyc
+__pycache__/

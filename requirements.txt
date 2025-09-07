@@ -1,0 +1,24 @@
+# Chess LLM - Apple Silicon Optimized Dependencies
+
+# Core PyTorch with Apple Silicon support
+torch>=2.6.0
+numpy>=1.24.0
+
+# Transformers and model utilities
+transformers>=4.40.0
+accelerate>=0.28.0
+
+# LoRA fine-tuning
+peft>=0.10.0
+
+# Dataset handling
+datasets>=2.16.0
+
+# Training utilities  
+trl>=0.8.0
+
+# System utilities
+packaging>=23.0
+bitsandbytes>=0.42.0
+
+# Note: bitsandbytes included for compatibility but may show warnings on Apple Silicon
